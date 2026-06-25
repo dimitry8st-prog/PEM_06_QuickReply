@@ -1,0 +1,4 @@
+# Зависимости FAQ-бота
+python-telegram-bot==21.5
+gigachat==0.1.37
+python-dotenv==1.0.1

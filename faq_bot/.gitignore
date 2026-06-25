@@ -1,0 +1,63 @@
+# ──────────────────────────────────────────
+#  .gitignore для FAQ Telegram-бота
+# ──────────────────────────────────────────
+
+.env
+
+# База данных SQLite (генерируется при запуске)
+*.db
+*.sqlite
+*.sqlite3
+
+# ──── Python ────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Дистрибутивы / сборки
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Кэш типов и линтеров
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.pytype/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ──── IDE ────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ──── macOS ────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ──── Windows ────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ──── Логи ────
+*.log
+logs/
